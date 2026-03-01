@@ -1,4 +1,4 @@
-# 🌐 I'm Nguyễn Quốc Anh - Born 2003
+# 🌐 I'm Trịnh Đức Thắng - Born 2004
 
 Chào mừng bạn đến repo của tôi
 Nơi trình bày các dự án tôi đã từng tham gia và quản lý qua git
@@ -33,11 +33,6 @@ git clone <repo link>
 
 ---
 
-## 📬 Contact
-- Email: [nqatech2003@nguyenquocanh.io.vn](://mailto:nqatech2003@nguyenquocanh.io.vn)  
-- Telegram : https://t.me/@nqatech2003  
-- GitHub: [Nguyenquocanhz](https://github.com/nguyenquocanhz)  
 
----
 
 ⭐ Don’t forget to leave a star if you like this project!
